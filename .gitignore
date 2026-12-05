@@ -1,0 +1,12 @@
+﻿# --- PHANToM GRID Wallet, Keys & Sensitive Secrets Protection ---
+.env
+.env.*
+*.key
+*.pem
+*wallet*.json
+*wallet*.txt
+*keystore*
+*mnemonic*
+*seed_phrase*
+*private_key*
+DEVELOPER_PLATFORM_IDENTITIES.md
