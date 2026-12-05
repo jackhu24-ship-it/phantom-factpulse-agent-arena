@@ -1,6 +1,6 @@
 {
   "gate_status": "PASS",
-  "audited_at_utc": "2026-12-05T15:23:43.323368+00:00",
+  "audited_at_utc": "2026-12-05T15:24:43.916990+00:00",
   "tournament": "202612_DoraHacks_Agent_Arena_Evidence_Mining",
   "project": "FactPulse",
   "commander": "Jack Hu",
@@ -30,7 +30,7 @@
     "demo_video_mp4": {
       "pass": true,
       "duration_s": 109.17,
-      "bytes": 14805389
+      "bytes": 15125451
     },
     "chaos_1500_benchmark": {
       "pass": true,
@@ -38,5 +38,5 @@
       "avg_latency_ms": 0.2102
     }
   },
-  "worm_gate_receipt": "WORM-GATE-AGENT-ARENA-CEE605C7A656372E"
+  "worm_gate_receipt": "WORM-GATE-AGENT-ARENA-FA15C7C89B7AB00C"
 }
