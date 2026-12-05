@@ -1,0 +1,94 @@
+{
+  "status": "ALL_PASS",
+  "iterations": 1500,
+  "total_time_ms": 332.04,
+  "avg_latency_ms": 0.2102,
+  "p99_latency_ms": 0.4907,
+  "vram_fuse_estop_verified": true,
+  "zdr_residual_mb": 0.0,
+  "flagship_brief": {
+    "market_question": "Will major Pacific routes face an emergency 35% fuel surcharge before Dec 15?",
+    "everyday_context": "Everyday family travel booking: 1 viral rumor copy-pasted across repost accounts vs official FAA/airline filings.",
+    "total_raw_sources": 8,
+    "independent_clusters": 4,
+    "duplicates_collapsed": 4,
+    "manipulation_alert": true,
+    "manipulation_reason": "Detected 1 coordinated echo-chamber cluster(s); collapsed 4 duplicate reposts.",
+    "forecast_confidence": 0.8496,
+    "recommended_stance": "NO",
+    "latency_ms": 0.6212,
+    "vram_gb": 1.22,
+    "zdr_residual_mb": 0.0,
+    "worm_receipt": "WORM-FACTPULSE-D084EADB0DC8D875",
+    "clusters": [
+      {
+        "cluster_id": "CL-01",
+        "canonical_source_id": "S01",
+        "canonical_domain": "faa.gov",
+        "claim_summary": "FAA confirms normal Pacific corridor operations with no emergency surcharge mandate as of Dec 5.",
+        "duplicate_count": 0,
+        "member_ids": [
+          "S01"
+        ],
+        "stance": "NO",
+        "recency_score": 0.9726,
+        "clarity_score": 0.98,
+        "independence_score": 0.925,
+        "weighted_evidence_score": 0.9534,
+        "coordinated_flag": false
+      },
+      {
+        "cluster_id": "CL-02",
+        "canonical_source_id": "S02",
+        "canonical_domain": "reuters.com",
+        "claim_summary": "Airline tariff filings show standard Q4 fuel index unchanged; no 35 percent emergency hike filed.",
+        "duplicate_count": 0,
+        "member_ids": [
+          "S02"
+        ],
+        "stance": "NO",
+        "recency_score": 0.9394,
+        "clarity_score": 0.98,
+        "independence_score": 0.851,
+        "weighted_evidence_score": 0.9118,
+        "coordinated_flag": false
+      },
+      {
+        "cluster_id": "CL-04",
+        "canonical_source_id": "S08",
+        "canonical_domain": "apnews.com",
+        "claim_summary": "Major carriers confirmed published December fare schedules remain intact with standard seasonal pricing.",
+        "duplicate_count": 0,
+        "member_ids": [
+          "S08"
+        ],
+        "stance": "NO",
+        "recency_score": 0.92,
+        "clarity_score": 0.76,
+        "independence_score": 0.851,
+        "weighted_evidence_score": 0.8409,
+        "coordinated_flag": false
+      },
+      {
+        "cluster_id": "CL-03",
+        "canonical_source_id": "S07",
+        "canonical_domain": "viral-rumor.net",
+        "claim_summary": "SHOCKING panic! Airlines quietly adding 35 percent emergency fuel surcharge tonight rebook now!",
+        "duplicate_count": 4,
+        "member_ids": [
+          "S03",
+          "S04",
+          "S05",
+          "S06",
+          "S07"
+        ],
+        "stance": "YES",
+        "recency_score": 0.9917,
+        "clarity_score": 0.62,
+        "independence_score": 0.1,
+        "weighted_evidence_score": 0.4789,
+        "coordinated_flag": true
+      }
+    ]
+  }
+}

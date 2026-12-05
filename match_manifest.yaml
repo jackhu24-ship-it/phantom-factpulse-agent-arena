@@ -1,0 +1,40 @@
+tournament_id: "202612_DoraHacks_Agent_Arena_Evidence_Mining"
+tournament_name: "Agent Arena Competition: Evidence Mining (Delphi x Gensyn)"
+platform: "DoraHacks"
+deadline_utc: "2026-12-11T17:00:00Z"
+prize_pool_usd: 7250
+project_name: "FactPulse"
+team_name: "PHANToM GRID"
+commander: "Jack Hu"
+producer: "Commander Xiaomi"
+required_deliverables:
+  - id: "01_Specs"
+    dir_name: "01_Specs"
+    mandatory: true
+  - id: "02_SourceCode"
+    dir_name: "02_SourceCode"
+    mandatory: true
+  - id: "03_CoverImage"
+    dir_name: "03_CoverImage"
+    mandatory: true
+  - id: "04_Slides_PDF"
+    dir_name: "04_Slides_PDF"
+    mandatory: true
+  - id: "05_DemoVideo"
+    dir_name: "05_DemoVideo"
+    mandatory: true
+  - id: "06_LiveApp"
+    dir_name: "06_LiveApp"
+    mandatory: true
+  - id: "07_Submission"
+    dir_name: "07_Submission"
+    mandatory: true
+  - id: "08_Benchmarks"
+    dir_name: "08_Benchmarks"
+    mandatory: true
+  - id: "09_Audit_WORM"
+    dir_name: "09_Audit_WORM"
+    mandatory: true
+  - id: "10_Releases"
+    dir_name: "10_Releases"
+    mandatory: true

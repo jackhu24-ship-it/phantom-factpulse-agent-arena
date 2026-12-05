@@ -1,0 +1,42 @@
+{
+  "gate_status": "PASS",
+  "audited_at_utc": "2026-12-05T14:58:00.921061+00:00",
+  "tournament": "202612_DoraHacks_Agent_Arena_Evidence_Mining",
+  "project": "FactPulse",
+  "commander": "Jack Hu",
+  "producer": "Commander Xiaomi",
+  "checks": {
+    "10_drawers_present": {
+      "pass": true,
+      "missing": []
+    },
+    "zero_cjk_leak": {
+      "pass": true,
+      "hits": []
+    },
+    "cover_16x9": {
+      "pass": true,
+      "size": [
+        2560,
+        1440
+      ],
+      "bytes": 181429
+    },
+    "slides_pdf_10p": {
+      "pass": true,
+      "pages": 10,
+      "bytes": 28303
+    },
+    "demo_video_mp4": {
+      "pass": true,
+      "duration_s": 151.07,
+      "bytes": 6563512
+    },
+    "chaos_1500_benchmark": {
+      "pass": true,
+      "iterations": 1500,
+      "avg_latency_ms": 0.2102
+    }
+  },
+  "worm_gate_receipt": "WORM-GATE-AGENT-ARENA-1CE582D1434EE218"
+}
